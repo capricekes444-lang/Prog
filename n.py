@@ -27,4 +27,4 @@ def zip_strings(strs: list[str]) -> str
     'adfbec'
     >>> zip_strings(['hello', 'bye', 'hi'])
     'hbheyilelo'
-    >>> zip_strings()
+    >>> zip_strings("aa",)
