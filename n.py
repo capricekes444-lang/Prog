@@ -30,4 +30,5 @@ def zip_strings(strs: list[str]) -> str
     >>> zip_strings(['aa', 'bb', 'cc'])
     'abcabc'
     >>> zip_strings(['ze', 'ds', 'op'])
-    'z
+    'zdoesp'
+    """
