@@ -47,4 +47,3 @@ if __name__ == "__main__":
         print("No need to decide!")
         
         
-    def select_not_lower(strs: list[str]) -> list[object] 
