@@ -1,86 +1,52 @@
-def select_not_lower(strs: list[str]) -> list[object]:
-    """
-    >>> select_not_lower(["Roep", "maar", "HALLO"])
-    [["Roep", "HALLO"], 1]
-    >>> select_not_lower(["Doei", "hi"])
-    [["Doei"], 1]
-    >>> select_not_lower(["ga", "Hier", "HALLO"])
-    [["Hier", "HALLO"], 1]
-    >>> select_not_lower(["Ja,", "nee"])
-    [["Ja,"], 1]
-    """
-
-    gekozen = []
-    aantal_overgeslagen = 0
-
-    for word in strs:
-        if word.islower():
-            aantal_overgeslagen += 1
-        else:
-            gekozen.append(word)
-    return [gekozen, aantal_overgeslagen]
-    
-
-def zip_strings(strs: list[str]) -> str
+def zip_strings(strs: list[str]) -> str:
     """
     >>> zip_strings(['abc', 'de', 'f'])
     'adfbec'
-    >>> zip_strings(['hello', 'bye', 'hi'])
-    'hbheyilelo'
     >>> zip_strings(['aa', 'bb', 'cc'])
     'abcabc'
     >>> zip_strings(['ze', 'ds', 'op'])
     'zdoesp'
+    >>> zip_strings([])
+    ''
     """
-    
-    
-    
-    def select_not_lower(strs: list[str]) -> list[object]:
-    """
-    >>> select_not_lower(['Roep', 'maar', 'HALLO'])
-    [['Roep', 'HALLO'], 1]
-    >>> select_not_lower(['Doei', 'hi'])
-    [['Doei'], 1]
-    >>> select_not_lower(['ga', 'Hier', 'HALLO'])
-    [['Hier', 'HALLO'], 1]
-    >>> select_not_lower([])
-    [[], 0]
-    """
-    gekozen = []
-    aantal_overgeslagen = 0
+    resultaat = ""
+    langste = 0
 
     for word in strs:
-        if word.islower():
-            aantal_overgeslagen += 1
-        else:
-            gekozen.append(word)
+        if len(word) > langste:
+            langste = len(word)
 
-    return [gekozen, aantal_overgeslagen]
-    
-    
-    
-    
-    
-    
-    
-    def select_not_lower(strs: list[str]) -> list[object]:
+    for i in range(langste):
+        for word in strs:
+            if i < len(word):
+                resultaat += word[i]
+
+    return resultaat
+
+
+def remove_prefix(s: str, prefix: str) -> str:
     """
-    >>> select_not_lower(['Roep', 'maar', 'HALLO'])
-    [['Roep', 'HALLO'], 1]
-    >>> select_not_lower(['Doei', 'hi'])
-    [['Doei'], 1]
-    >>> select_not_lower(['ga', 'Hier', 'HALLO'])
-    [['Hier', 'HALLO'], 1]
-    >>> select_not_lower([])
-    [[], 0]
+    >>> remove_prefix('toedeloe', 'toe')
+    'deloe'
+    >>> remove_prefix('griekse', 'griek')
+    'se'
+    >>> remove_prefix('televisie', 'tele')
+    'visie'
+    >>> remove_prefix('', '')
+    ''
+    >>> remove_prefix('hallo', 'halp')
+    'hallo'
     """
-    gekozen = []
-    aantal_overgeslagen = 0
+    if len(prefix) > len(s):
+        return s
 
-    for word in strs:
-        if word.islower():
-            aantal_overgeslagen += 1
-        else:
-            gekozen.append(word)
+    for i in range(len(prefix)):
+        if s[i] != prefix[i]:
+            return s
 
-    return [gekozen, aantal_overgeslagen]
+    nieuwestr = ""
+
+    for i in range(len(prefix), len(s)):
+        nieuwestr += s[i]
+
+    return nieuwestr
