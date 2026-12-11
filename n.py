@@ -21,3 +21,4 @@ def select_not_lower(strs: list[str]) -> list[object]:
     return [gekozen, aantal_overgeslagen]
     
 
+def zip_strings(strs)
