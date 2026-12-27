@@ -97,4 +97,4 @@ b=int(input("Enter a number for b"))
 c=int(input("Enter a number for c"))
 
 R1=(a>b) and (a>c)
-R2=()
+R2=(a>b) or (a>c)
