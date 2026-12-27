@@ -57,3 +57,4 @@ print("a is =", a, "b is =", b)
 '''
 #Operators
 #Arithmetic operators
+a=int(input("Enter a"))
