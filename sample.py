@@ -91,3 +91,8 @@ print(f"{a} != {b} = {a!=b}")
 a==10 (checking)
 a=10 (saying)
 
+'''
+a=int(input("Enter a number for a"))
+b=int(input("Enter a number for b"))
+a=int(input("Enter a number for a"))
+b=int(input("Enter a number for b"))
