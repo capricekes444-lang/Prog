@@ -70,3 +70,6 @@ print(f"{a} ** {b} = {a**b}")
 
 '''
 b=int(input("Enter a value for b"))
+a=int(input("Enter a value for a"))
+c=int(input("Enter a value for c"))
+
