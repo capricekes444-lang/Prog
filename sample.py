@@ -23,7 +23,8 @@ c=a+b
 print("c value is = ",c)
 
 '''
-
+#string
+nam=
 
 
 
