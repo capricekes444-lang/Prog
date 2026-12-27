@@ -69,4 +69,4 @@ print(f"{a} % {b} = {a%b}")
 print(f"{a} ** {b} = {a**b}")
 
 '''
-b
+b=int(input("Enter a value for b"))
