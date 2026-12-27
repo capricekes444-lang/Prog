@@ -88,4 +88,6 @@ print(f"{a} <= {b} = {a<=b}")
 print(f"{a} == {b} = {a==b}")
 print(f"{a} != {b} = {a!=b}")
 
-a==
+a==10 (checking)
+a=10 (saying)
+'''
