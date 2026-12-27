@@ -50,3 +50,5 @@ print("The average =",AVG)
 '''
 a=int(input("Enter a number for a"))
 b=int(input("Enter a number for b"))
+
+
