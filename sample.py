@@ -32,7 +32,7 @@ P=float(input("Enter the value of P"))
 N=float(input("Enter the number of years"))
 R=float(input("Enter the rate of intrest"))
 SI= (P*N*R) / 100
-print(SI)
+print("SI)
 
 
 
