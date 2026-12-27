@@ -52,4 +52,4 @@ a=int(input("Enter a number for a"))
 b=int(input("Enter a number for b"))
 
 a, b=b, a
-print("a is =", a)("b")
+print("a is =", a, "b is =", b)
