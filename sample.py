@@ -47,4 +47,5 @@ print("The final total =",FM)
 AVG= FM / 5
 print("The average =",AVG)
 
+'''
 
