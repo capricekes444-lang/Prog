@@ -3,4 +3,5 @@
 import keyword
 print(keyword.kwlist)
 '''
-# 
+# Integer inputs
+a
