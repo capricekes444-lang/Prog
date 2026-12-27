@@ -75,4 +75,4 @@ c=int(input("Enter a value for c"))
 
 Root=((b**2) - 4*a*c) / 2*a
 
-print(Root)
+print("Root is =", Root)
