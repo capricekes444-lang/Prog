@@ -48,4 +48,4 @@ AVG= FM / 5
 print("The average =",AVG)
 
 '''
-
+a=int(input("Enter a number for a"))
