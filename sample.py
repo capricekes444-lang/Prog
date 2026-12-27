@@ -54,7 +54,8 @@ b=int(input("Enter a number for b"))
 print("a is =", a, "b is =", b)
 a, b=b, a
 print("a is =", a, "b is =", b)
-'''
+
+
 #Operators
 #Arithmetic operators
 a=int(input("Enter a number for a"))
@@ -67,3 +68,6 @@ print(f"{a} * {b} = {a*b}")
 print(f"{a} // {b} = {a//b}")
 print(f"{a} % {b} = {a%b}")
 print(f"{a} ** {b} = {a**b}")
+
+'''
+
