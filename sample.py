@@ -39,3 +39,4 @@ R=float(input("Enter the rate of intrest"))
 
 
 
+
