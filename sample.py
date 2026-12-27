@@ -99,4 +99,4 @@ c=int(input("Enter a number for c"))
 R1=(a>b) and (a>c)
 R2=(a>b) or (a>c)
 
-print("R1 is =R1, R2)
+print("R1 is =",R1, R2)
