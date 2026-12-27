@@ -22,7 +22,7 @@ c=a+b
 
 print("c value is = ",c)
 
-'''
+
 #string
 name=input("Enter your name")
 city=input("Enter your city ")
