@@ -81,7 +81,7 @@ print("Root is =", Root)
 a=int(input("Enter a number for a"))
 b=int(input("Enter a number for b"))
 
-print(f"{a} + {b} = {a+b}")
+print(f"{a} + {b} = {a>b}")
 print(f"{a} - {b} = {a-b}")
 print(f"{a} / {b} = {a/b}")
 print(f"{a} * {b} = {a*b}")
