@@ -46,6 +46,6 @@ FM=(mark1+mark2+mark3+mark4+mark5)
 print("The final total =",FM)
 
 AVG= FM / 5
-print("The average =")
+print("The average =",AVG)
 
 
