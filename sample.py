@@ -42,7 +42,7 @@ mark3=int(input("Enter mark 3"))
 mark4=int(input("Enter mark 4"))
 mark5=int(input("Enter mark 5"))
 
-FM=
+FM=(mark1+mark2+mark3+mark4+mark5) 
 
 
 
