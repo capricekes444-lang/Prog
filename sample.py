@@ -1,3 +1,3 @@
 #Add two numbers
 import kwyword
-print(keyword.k)
+print(keyword.kwlist)
