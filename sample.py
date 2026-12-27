@@ -94,5 +94,5 @@ a=10 (saying)
 '''
 a=int(input("Enter a number for a"))
 b=int(input("Enter a number for b"))
-a=int(input("Enter a number for a"))
-b=int(input("Enter a number for b"))
+c=int(input("Enter a number for c"))
+
