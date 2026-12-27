@@ -38,9 +38,11 @@ print("Simple intrest is =",SI)
 
 mark1=int(input("Enter mark 1"))
 mark2=int(input("Enter mark 2"))
-mark3=int(input("Enter mark 1"))
+mark3=int(input("Enter mark 3"))
+mark4=int(input("Enter mark 4"))
+mark5=int(input("Enter mark 5"))
 
-
+FM=
 
 
 
