@@ -58,3 +58,4 @@ print("a is =", a, "b is =", b)
 #Operators
 #Arithmetic operators
 a=int(input("Enter a"))
+b=int(input("Enter a number for b"))
