@@ -36,7 +36,7 @@ print("Simple intrest is =",SI)
 
 '''
 
-mark1=int(in)
+mark1=int(input("Enter mark 1"))
 
 
 
