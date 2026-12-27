@@ -24,7 +24,8 @@ print("c value is = ",c)
 
 '''
 #string
-name=input
+name=input("Enter your name")
+city=input("Enter your city ")
 
 
 
