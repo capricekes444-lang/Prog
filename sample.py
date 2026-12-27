@@ -48,7 +48,7 @@ AVG= FM / 5
 print("The average =",AVG)
 
 '''
-
+# Interchanging (swapping) of two numbers
 a=int(input("Enter a number for a"))
 b=int(input("Enter a number for b"))
 print("a is =", a, "b is =", b)
