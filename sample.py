@@ -96,4 +96,4 @@ a=int(input("Enter a number for a"))
 b=int(input("Enter a number for b"))
 c=int(input("Enter a number for c"))
 
-R1=a
+R1=
