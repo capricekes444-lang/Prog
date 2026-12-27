@@ -76,7 +76,7 @@ c=int(input("Enter a value for c"))
 Root=((b**2) - 4*a*c) / 2*a
 
 print("Root is =", Root)
-'''
+
 #Relational operator
 a=int(input("Enter a number for a"))
 b=int(input("Enter a number for b"))
@@ -91,3 +91,5 @@ print(f"{a} != {b} = {a!=b}")
 a==10 (checking)
 a=10 (saying)
 '''
+
+
