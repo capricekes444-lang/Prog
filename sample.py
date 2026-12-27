@@ -4,4 +4,4 @@ import keyword
 print(keyword.kwlist)
 '''
 # Integer inputs
-a=int(input)
+a=int(input("Enter the value of a "))
