@@ -45,6 +45,7 @@ mark5=int(input("Enter mark 5"))
 FM=(mark1+mark2+mark3+mark4+mark5) 
 print("The final total =",FM)
 
+AVG= FM / 5
 
 
 
