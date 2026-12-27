@@ -29,7 +29,7 @@ city=input("Enter your city ")
 print("My name is ",name,"My City is ",city)
 '''
 P=float(input("Enter the value of P"))
-
+N=float(input("Enter the number of years"))
 
 
 
