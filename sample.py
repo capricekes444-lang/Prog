@@ -36,7 +36,7 @@ print("Simple intrest is =",SI)
 
 '''
 
-mark
+marks
 
 
 
