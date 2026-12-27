@@ -14,7 +14,7 @@ print("c value is = ",c)
 '''
 #float inputs
 # Integer inputs
-a=int(input("Enter the value of a "))
+a=float(input("Enter the value of a "))
 
 b=int(input("Enter the value of b "))
 
