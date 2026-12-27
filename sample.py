@@ -24,7 +24,7 @@ print("c value is = ",c)
 
 '''
 #string
-nam=
+name=str
 
 
 
