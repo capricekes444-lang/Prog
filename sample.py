@@ -28,7 +28,7 @@ name=input("Enter your name")
 city=input("Enter your city ")
 print("My name is ",name,"My City is ",city)
 '''
-P=
+P=float(input("Enter the value of P"))
 
 
 
