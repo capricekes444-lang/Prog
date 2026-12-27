@@ -21,3 +21,15 @@ b=float(input("Enter the value of b "))
 c=a+b
 
 print("c value is = ",c)
+
+
+
+
+
+
+
+
+
+
+
+
