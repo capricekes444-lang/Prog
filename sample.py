@@ -34,6 +34,8 @@ R=float(input("Enter the rate of intrest"))
 SI= (P*N*R) / 100
 print("Simple intrest is =",SI)
 
+'''
+
 
 
 
