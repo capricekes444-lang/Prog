@@ -88,7 +88,7 @@ name=input("What is your name?")
 print(name.lower())
 print(name.upper())
 print(name.title())
-"""
+
 x=1
 y="hi"
 z=1j
@@ -96,3 +96,5 @@ z=1j
 print(type(x))
 print(type(y))
 print(type(z))
+"""
+
