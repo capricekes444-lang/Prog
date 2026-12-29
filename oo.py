@@ -31,6 +31,6 @@ print(word.find("T"))
 name=input(int("What is your name?"))
 age=input(int("What is your age?"))
 
-print(f"My name is {name}")
+print(f"My name is {name} and I am {age} years old")
 
 
