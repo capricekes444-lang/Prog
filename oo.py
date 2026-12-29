@@ -50,7 +50,7 @@ country=input("Where are you from?")
 print("Hi", name, "Your mobile number is", mobile, "You're from", country)
 
 """
-
+"""
 a="10"
 b="15"
 print(int(a)+int(b))
@@ -59,6 +59,7 @@ a=100.34
 b=int(a)
 
 print(b)
+"""
 
 result=str(age)
 print("myage is" + age)
