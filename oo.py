@@ -77,8 +77,9 @@ print(sentence.lower())
 print(sentence.upper())
 print(sentence.title())
 
-"""
-
 sentence="I love python"
 print(sentence.split())
 
+"""
+
+sentence="I love p"
