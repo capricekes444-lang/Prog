@@ -74,3 +74,5 @@ print(total/3)
 """
 
 sentence="PYTHON IS FUN"
+print(sentence.lower())
+print()
