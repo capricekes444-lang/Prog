@@ -84,4 +84,4 @@ print(sentence.split())
 
 sentence="I love python"
 print(sentence.split())
-print(sentence.join())
+print(sentence."-".join())
