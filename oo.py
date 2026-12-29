@@ -60,6 +60,6 @@ b=int(a)
 
 print(b)
 """
-
+age=25
 result=str(age)
 print("my age is" + result)
