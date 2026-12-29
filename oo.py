@@ -71,9 +71,13 @@ mark3=int(input("Enter mark3"))
 total=mark1+mark2+mark3
 print(total)
 print(total/3)
-"""
 
 sentence="PYTHON IS FUN"
 print(sentence.lower())
 print(sentence.upper())
 print(sentence.title())
+
+"""
+
+sentence="I love python"
+print()
