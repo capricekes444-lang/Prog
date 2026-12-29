@@ -83,4 +83,4 @@ print(sentence.split())
 """
 
 sentence="I love python"
-print(sentence(-))
+print(sentence(-=))
