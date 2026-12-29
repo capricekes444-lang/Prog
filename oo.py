@@ -24,8 +24,11 @@ word="PYTHON"
 print(word[2:])
 
 """
-
+"""
 word="PYTHON"
 print(word.find("T"))
+"""
+name=input(int("What is your name?"))
+
 
 
