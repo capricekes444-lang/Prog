@@ -20,7 +20,7 @@ print(x==y)
 
 """
 word="PYTHON"
-print(word[2:4])
+print(word[2:])
 
 
 
