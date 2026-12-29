@@ -82,6 +82,6 @@ print(sentence.split())
 
 """
 
-sentence="I love python"
+sentence="I" ""
 print(sentence.split())
 print(sentence."-".join())
