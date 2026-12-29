@@ -13,7 +13,5 @@ print(a/b)
 print(a-b)
 """
 
-a=10.5
-b=6.5
-print(a+b)
-
+x=10
+y=5
