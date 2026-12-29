@@ -1,4 +1,5 @@
-name=input("Enter your name:", "Enter your country:", "What course are you doing?")
+name=input("Enter your name:")
 country=input("Enter your country:")
+course=input("What course are you doing?)
 
 print("Hello", name, )
