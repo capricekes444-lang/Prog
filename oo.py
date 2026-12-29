@@ -83,5 +83,5 @@ print(sentence.split())
 """
 
 sentence=['I', 'love', 'python']
-result= "-"
+result= "-".join(sentence)
 print(result)
