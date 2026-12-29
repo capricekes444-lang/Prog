@@ -61,3 +61,4 @@ b=int(a)
 print(b)
 
 result=str(age)
+print("myage is" + age)
