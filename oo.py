@@ -62,4 +62,4 @@ print(b)
 """
 
 result=str(age)
-print("myage is" + age)
+print("my age is" + age)
