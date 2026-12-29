@@ -82,4 +82,5 @@ print(sentence.split())
 
 """
 
-sentence="I love p"
+sentence="I love python"
+print(sentence)
