@@ -60,4 +60,4 @@ b=int(a)
 
 print(b)
 
-result
+result=str(age)
