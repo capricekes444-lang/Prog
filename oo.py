@@ -42,5 +42,6 @@ word="apple"
 print(word.replace("apple", "mango"))
 
 """
-name=input
+name=input("What is your name?")
+
 
