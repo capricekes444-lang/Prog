@@ -20,5 +20,5 @@ print(x==y)
 
 """
 word="PYTHON"
-
+print(word[0:3])
 
