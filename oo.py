@@ -96,7 +96,7 @@ z=1j
 print(type(x))
 print(type(y))
 print(type(z))
-"""
+
 
 a=float(input("enter value of a"))
 b=float(input("enter value of b"))
@@ -104,3 +104,5 @@ c=float(input("enter value of c"))
 
 s= (a+b+c) / 2
 print(s)
+"""
+
