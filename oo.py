@@ -12,10 +12,13 @@ print(a*b)
 print(a/b)
 print(a-b)
 """
-
+"""
 x=10
 y=10
 print(x != y)
 print(x==y)
 
 """
+
+word="PYTHON"
+print(word[2])
