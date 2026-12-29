@@ -94,4 +94,4 @@ x=1
 y="hi"
 z=1j
 
-print()
+print(type())
