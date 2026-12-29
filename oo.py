@@ -34,13 +34,13 @@ age= input("What is your age?")
 print(f"My name is {name} and I am {age} years old")
 
 """
-"""
+
 word= "hello"
 print(word.upper())
 
-"""
 word="apple"
 print(word.replace("apple", "mango"))
 
 """
+
 
