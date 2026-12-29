@@ -43,5 +43,8 @@ print(word.replace("apple", "mango"))
 
 """
 name=input("What is your name?")
+mobile=input("What is your mobile number?")
+country=input("Where are you from?")
+
 
 
