@@ -98,3 +98,6 @@ print(type(y))
 print(type(z))
 """
 
+a=float(input("enter value of a"))
+b=float(input("enter value of b"))
+c=float(input("enter value of c"))
