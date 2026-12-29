@@ -19,10 +19,11 @@ print(x != y)
 print(x==y)
 
 """
+"""
 word="PYTHON"
 print(word[2:])
 
-
+"""
 
 
 
