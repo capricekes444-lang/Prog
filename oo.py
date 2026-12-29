@@ -41,3 +41,5 @@ print(word.upper())
 """
 word="apple"
 print(word.replace("apple", "mango"))
+
+
