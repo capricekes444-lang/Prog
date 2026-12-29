@@ -39,4 +39,5 @@ word= "hello"
 print(word.upper())
 
 """
+word="apple"
 
