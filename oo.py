@@ -65,7 +65,7 @@ age=25
 result=str(age)
 print("my age is" + result)
 """
-mark1=input(int("Enter mark1"))
+mark1=int(input("Enter mark1"))
 mark2=input(int("Enter mark2"))
 mark3=input(int("Enter mark3"))
 
