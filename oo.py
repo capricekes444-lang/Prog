@@ -26,6 +26,6 @@ print(word[2:])
 """
 
 word="PYTHON"
-
+print(word.find())
 
 
