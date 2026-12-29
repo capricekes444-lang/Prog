@@ -90,3 +90,8 @@ print(name.lower())
 print(name.upper())
 print(name.title())
 
+x=1
+y="hi"
+z=1j
+
+print()
