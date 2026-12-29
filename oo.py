@@ -80,4 +80,4 @@ print(sentence.title())
 """
 
 sentence="I love python"
-print()
+print(sentence.split())
