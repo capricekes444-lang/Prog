@@ -28,8 +28,8 @@ print(word[2:])
 word="PYTHON"
 print(word.find("T"))
 """
-name= input(str("What is your name?"))
-age= input(int("What is your age?"))
+name= input("What is your name?"))
+age= input("What is your age?"))
 
 print(f"My name is {name} and I am {age} years old")
 
