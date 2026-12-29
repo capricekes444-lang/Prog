@@ -5,8 +5,6 @@ course=input("What course are you doing?")
 
 print("Hello", name, country, course)
 
-"""
-
 a=10
 b=5
 print(a+b)
@@ -14,3 +12,4 @@ print(a*b)
 print(a/b)
 print(a-b)
 """
+
