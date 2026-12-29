@@ -55,5 +55,7 @@ a="10"
 b="15"
 print(int(a)+int(b))
 
-a=100
-b=float(a)
+a=100.34
+b=int(a)
+
+print(b)
