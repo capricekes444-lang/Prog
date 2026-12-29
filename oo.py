@@ -102,5 +102,5 @@ a=float(input("enter value of a"))
 b=float(input("enter value of b"))
 c=float(input("enter value of c"))
 
-s= (a+b+c)m / 2
+s= (a+b+c) / 2
 print(s)
