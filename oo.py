@@ -64,10 +64,11 @@ print(b)
 age=25
 result=str(age)
 print("my age is" + result)
-"""
+
 mark1=int(input("Enter mark1"))
 mark2=int(input("Enter mark2"))
 mark3=int(input("Enter mark3"))
 total=mark1+mark2+mark3
 print(total)
 print(total/3)
+"""
