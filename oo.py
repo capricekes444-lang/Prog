@@ -19,5 +19,6 @@ print(x != y)
 print(x==y)
 
 """
+word="PYTHON"
 
 
