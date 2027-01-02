@@ -1,2 +1,3 @@
 def goodbye(name):
-    print(input, "Goodbye")
+    name = input("What is your name?")
+    print(name, "Goodbye")
