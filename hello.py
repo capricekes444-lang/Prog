@@ -1,4 +1,4 @@
-names = ["Caprice", "Sally", "Suii"]
+names = ["Caprice", "Sally", "Suii",  "poo", "shoo"]
 
 
 for name in names:
