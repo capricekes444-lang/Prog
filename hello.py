@@ -1,1 +1,1 @@
-for name in 
+for name in ["Caprice", "Sally", "Suii"]
