@@ -3,3 +3,4 @@ def goodbye(name):
     print(name, "Goodbye")
   
 goodbye("")
+goodbye("")
