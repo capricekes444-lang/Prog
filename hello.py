@@ -9,4 +9,4 @@ Write a function named print_right that takes a string named text as a parameter
 def print_right(text):
     print(len(text[:40])
     
-prin
+print_right('caprice')
