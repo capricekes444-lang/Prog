@@ -1,5 +1,5 @@
 names = ["Caprice", "Sally", "Suii"]
 
 
-for name in [:
+for name in :
     print("Hello", name)
