@@ -1,2 +1,2 @@
-def goodbye(input("What is your name")):
+def goodbye(name):
     print(input, "Goodbye")
