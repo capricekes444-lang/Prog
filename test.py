@@ -1,1 +1,3 @@
-This is a print  stats
+def goodbye():
+  print(input, "Goodbye")
+goodbye()
